@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mlops-project-3"
+version = "0.1"
+authors = [
+    { name = "Alex-Geraldo" }
+]
+dependencies = [
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "psycopg2-binary",
+    "apache-airflow-providers-google",
+    "setuptools",
+    "imbalanced-learn",
+    "redis",
+    "flask",
+    "prometheus_client",
+    "alibi-detect",
+    "astro-run-dag"
+]
